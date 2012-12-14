@@ -5,4 +5,5 @@ compiler infrastructure. Therefore, SMACK can (at least in theory) check any
 program that can be compiled with LLVM. It should also be relatively easy to
 implement and try out different extensions on top of SMACK.
 
-![School of Computing, University of Utah](SoClogo_red_small.png)
+[[SoClogo_red_small.png]]
+
