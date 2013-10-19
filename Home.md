@@ -1,4 +1,4 @@
-[[SoClogo_red_small.png]] ![IMDEA Software Institute](http://www.software.imdea.org/index.html)
+[[SoClogo_red_small.png]] ![IMDEA Software Institute](http://www.software.imdea.org/img/logo.png)
 
 
 [SMACK](http://smackers.github.com/smack/) is a modular software verification
