@@ -1,4 +1,4 @@
-[[SoClogo_red_small.png]] ![IMDEA Software Institute](http://www.software.imdea.org/img/logo.png)
+[![SOAR Lab](soarlab.png)](http://soarlab.org/)   [![School of Computing](SoClogo_red_small.png)](http://www.cs.utah.edu/) [![IMDEA Software Institute](http://www.software.imdea.org/img/logo.png)](http://software.imdea.org/)
 
 
 [SMACK](http://smackers.github.com/smack/) is a modular software verification
