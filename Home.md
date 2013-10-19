@@ -192,7 +192,7 @@ verifier.
 
 * For general questions, first consult the [FAQ](FAQ).
 
-* If something is otherwise broken or missing, open an issue.
+* If something is otherwise broken or missing, open an [issue](https://github.com/smackers/smack/issues).
 
 * As a last resort, send mail to 
   [Michael](mailto:michael.emmi@gmail.com), [Zvonimir](mailto:zvonimir@cs.utah.edu), or both.
