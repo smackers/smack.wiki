@@ -190,7 +190,7 @@ verifier.
 
 ## Support
 
-* For general questions, first consult the [FAQ](FAQ).
+* For general questions, first consult the [FAQ](https://github.com/smackers/smack/wiki/FAQ).
 
 * If something is otherwise broken or missing, open an [issue](https://github.com/smackers/smack/issues).
 
