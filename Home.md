@@ -16,8 +16,8 @@ of SMACK.
 ## Requirements
 
 SMACK depends on the following projects:
-* [LLVM](http://www.llvm.org) (release [3.2](http://llvm.org/releases/download.html#3.2)),
-  [clang](http://clang.llvm.org) (release [3.2](http://llvm.org/releases/download.html#3.2))
+* [LLVM](http://www.llvm.org) (release [3.3](http://llvm.org/releases/download.html#3.3)),
+  [clang](http://clang.llvm.org) (release [3.3](http://llvm.org/releases/download.html#3.3))
 * [Python](http://www.python.org) (version 2.7)
 
 Currently, SMACK supports the following back-end verifiers:
