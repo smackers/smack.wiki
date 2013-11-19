@@ -13,6 +13,13 @@ architecture of SMACK encourages prototyping custom software verifiers on top
 of SMACK.
 
 
+## Table of Contents
+
+* [Home](Home) (this page)
+* [Smackers](Smackers)
+* [FAQ](FAQ)
+
+
 ## Requirements
 
 SMACK depends on the following projects:
@@ -190,7 +197,7 @@ verifier.
 
 ## Support
 
-* For general questions, first consult the [FAQ](https://github.com/smackers/smack/wiki/FAQ).
+* For general questions, first consult the [FAQ](FAQ).
 
 * If something is otherwise broken or missing, open an [issue](https://github.com/smackers/smack/issues).
 
