@@ -15,9 +15,9 @@ of SMACK.
 
 ## Table of Contents
 
-* [Home](Home) (this page)
-* [Smackers](Smackers)
-* [FAQ](FAQ)
+* [[Home|Home]] (this page)
+* [[Smackers|Smackers]]
+* [[FAQ|FAQ]]
 
 
 ## Requirements
@@ -197,7 +197,7 @@ verifier.
 
 ## Support
 
-* For general questions, first consult the [FAQ](FAQ).
+* For general questions, first consult the [[FAQ|FAQ]].
 
 * If something is otherwise broken or missing, open an [issue](https://github.com/smackers/smack/issues).
 
