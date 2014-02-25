@@ -194,10 +194,10 @@ verifier leverages to generate more informative error traces. Then, the generate
 file is translated into Boogie code, which is in turn passed to the chosen back-end
 verifier.
 
-### Writing Boogie code directly in C programs.
+### Writing Boogie Code Directly in C Programs
 
 In order to pass custom Boogie code through SMACK's translation from C code,
-SMACK interprets calls the following procedures (declared in `smack.h`)
+SMACK interprets calls to the following procedures (declared in `smack.h`)
 specially:
 
 * `void __SMACK_code(const char *fmt, ...);`
@@ -244,8 +244,8 @@ __SMACK_code("call {:async} @(@);", Push, 2);
 __SMACK_code("call {:async} x := @();", Pop);
 __SMACK_code("call {:async} x := @();", Pop);
 ````
-While the `{:async}` attributes have no intrinsic meaning in Boogie, the can be
-used as directives for other tools which interpret concurrency primitives, such
+While the `{:async}` attributes have no intrinsic meaning in Boogie, they can be
+used as directives for other tools that interpret concurrency primitives, such
 as Corral.
 
 ## Support
