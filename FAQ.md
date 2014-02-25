@@ -11,7 +11,3 @@ You should contact the authors of that dependency (e.g., LLVM, Z3, Boogie, Corra
 ### Why is `opt -load smack.dylib` failing with an `Undefined symbol` error?
 
 When LLVM is compiled and installed on OSX (with `--enable-optimized`), many symbols on which `smack.dylib` depends have been stripped from LLVM's `opt` executable.  Configuring LLVM with `--enable-keep-symbols` resolves this problem.
-
-### What if linking fails due to missing symbols from libcurses?
-
-In that case LLVM should be reconfigured with the additional flags `--enable-curses=no` and `--enable-terminfo=no`, then be rebuilt and reinstalled.
