@@ -23,13 +23,14 @@ of SMACK.
 ## Requirements
 
 SMACK depends on the following projects:
-* [LLVM](http://www.llvm.org) (release [3.3](http://llvm.org/releases/download.html#3.3)),
-  [clang](http://clang.llvm.org) (release [3.3](http://llvm.org/releases/download.html#3.3))
-* [Python](http://www.python.org) (version 2.7)
+* [LLVM](http://www.llvm.org) (release [3.4](http://llvm.org/releases/download.html#3.4)),
+  [clang](http://clang.llvm.org) (release [3.4](http://llvm.org/releases/download.html#3.4))
+* [Python](http://www.python.org) (version 2.7) for SMACK scripts
+* [mono](http://www.mono-project.com) (version 3.2.6) for Boogie and Corral back-end verifiers
 
 Currently, SMACK supports the following back-end verifiers:
-* [Boogie](http://boogie.codeplex.com), default theorem prover is [Z3](http://z3.codeplex.com/)
-* [Corral](http://corral.codeplex.com), default theorem prover is [Z3](http://z3.codeplex.com/)
+* [Boogie](http://boogie.codeplex.com) (changeset f59ad49fc3a4), default theorem prover is [Z3](http://z3.codeplex.com/)
+* [Corral](http://corral.codeplex.com) (changeset 9311d7273384), default theorem prover is [Z3](http://z3.codeplex.com/)
 
 To configure, build, and install LLVM and clang, follow their [Getting Started
 Quickly](http://llvm.org/docs/GettingStarted.html#getting-started-quickly-a-summary)
