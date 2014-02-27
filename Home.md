@@ -26,7 +26,7 @@ used in several verification research prototypes.
 
 SMACK depends on the following projects:
 * [LLVM](http://www.llvm.org) (release [3.4](http://llvm.org/releases/download.html#3.4)),
-  [clang](http://clang.llvm.org) (release [3.4](http://llvm.org/releases/download.html#3.4))
+  [Clang](http://clang.llvm.org) (release [3.4](http://llvm.org/releases/download.html#3.4))
 * [Python](http://www.python.org) (version 2.7) for SMACK scripts
 * [mono](http://www.mono-project.com) (version 3.2.6) for Boogie and Corral back-end verifiers
 
@@ -34,9 +34,9 @@ Currently, SMACK supports the following back-end verifiers:
 * [Boogie](http://boogie.codeplex.com) (changeset f59ad49fc3a4), default theorem prover is [Z3](http://z3.codeplex.com/)
 * [Corral](http://corral.codeplex.com) (changeset 9311d7273384), default theorem prover is [Z3](http://z3.codeplex.com/)
 
-To configure, build, and install LLVM and clang, follow their [Getting Started
+To configure, build, and install LLVM and Clang, follow their [Getting Started
 Quickly](http://llvm.org/docs/GettingStarted.html#getting-started-quickly-a-summary)
-summary. You have to build and install LLVM and clang from sources since SMACK
+summary. You have to build and install LLVM and Clang from sources since SMACK
 does not build properly with their packaged versions. SMACK supports only major
 LLVM releases and not the latest version found on its Subversion repository.
 Therefore, instead of checking out LLVM from SVN, download its sources for the
@@ -55,7 +55,7 @@ SMACK is known to work on the following platforms:
 ### Fully Automated Installation, in Linux
 
 To get you started with SMACK quickly on Linux, we provide a reference
-installation script that downloads and installs Z3, Boogie, Corral, LLVM/clang,
+installation script that downloads and installs mono, Z3, Boogie, Corral, LLVM/Clang,
 and SMACK. Simply download
 [build-linux.sh](http://github.com/smackers/smack/blob/master/bin/build-linux.sh)
 and execute it.
@@ -65,16 +65,10 @@ it will work out-of-the-box on all platforms and required software
 combinations. You can still give it a try and modify it based on your specific
 needs.
 
-**Known problems:**
-Z3 source code cannot be cloned from codeplex using git sometimes. This is a
-known
-[problem](http://z3.codeplex.com/wikipage?title=Git%20HTTPS%20cloning%20errors).
-In that case you can manually download Z3's sources from its codeplex site.
-
 ### Fully Automated Installation, in Windows/Cygwin
 
 Similarly to Linux, we provide a reference installation script that downloads
-and installs LLVM/clang and SMACK on Cygwin. Simply download
+and installs LLVM/Clang and SMACK on Cygwin. Simply download
 [build-cygwin.sh](http://github.com/smackers/smack/blob/master/bin/build-cygwin.sh)
 and execute it.
 
@@ -111,12 +105,11 @@ which it always works.
 
 3. Build and install SMACK:
    ```Shell
-   make
+   makecd ..
    make install
    ```
-   If everything goes well, you should now have `lib/libsmack.a` and `lib/smack.so`
-   (or `smack.dylib` on MacOS, or `smack.dll` on Cygwin) in the SMACK installation
-   directory.
+   If everything goes well, you should now have `bin/smack` binary
+   (or `smack.exe` on Cygwin) in the SMACK installation directory.
 
 4. Create an environment variable called `BOOGIE` containing a Boogie invocation
    command for your platform. For example:
@@ -126,7 +119,7 @@ which it always works.
    Similarly, if using Corral create an environment variable called `CORRAL`.
 
 **Important note:**
-LLVM/clang binaries (e.g., `clang`, `llvm-link`, `opt`) should all be in your `PATH`,
+LLVM/Clang binaries (e.g., `clang`, `llvm-link`, `opt`) should all be in your `PATH`,
 as well as your `smack-install-dir/bin` directory!
 
 
@@ -183,7 +176,7 @@ smack-verify.py simple.c -o simple.bpl
 ```
 SMACK should report no errors for this example.
 
-Under the hood, SMACK first compiles the example into an LLVM bitcode file using clang:
+Under the hood, SMACK first compiles the example into an LLVM bitcode file using Clang:
 ```Shell
 clang -c -Wall -emit-llvm -O0 -g -I../../include/smack simple.c -o simple.bc
 ```
