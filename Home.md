@@ -49,11 +49,6 @@ SMACK is known to work on the following platforms:
 * MacOS
 * Cygwin
 
-**Note for Cygwin users:**
-You should configure LLVM/clang with the `--enable-shared` option (which may also
-require the `--enable-optimized` option).  Then when configuring SMACK you should
-use these options as well.
-
 
 ## Installation
 
