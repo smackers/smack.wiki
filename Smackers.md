@@ -6,4 +6,4 @@
 ### Contributors
 
 * [Pantazis Deligiannis](http://www.doc.ic.ac.uk/~pd1113/index.html) (Imperial College London)
-* Arvind Haran ([SOAR Lab](http://soarlab.org/), University of Utah)
+* [Arvind Haran](http://www.cs.utah.edu/~haran) ([SOAR Lab](http://soarlab.org/), University of Utah)
