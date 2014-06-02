@@ -1,1 +1,9 @@
-Blah
+1. [SMACK: Decoupling Source Language Details from Verifier Implementations](http://soarlab.org/2014/05/smack-decoupling-source-language-details-from-verifier-implementations/) **[main reference]**  
+Zvonimir Rakamaric, Michael Emmi  
+26th International Conference on Computer Aided Verification (CAV 2014)
+2. [A Scalable Memory Model for Low-Level Code](http://soarlab.org/2009/01/a-scalable-memory-model-for-low-level-code/)  
+Zvonimir Rakamaric, Alan J. Hu  
+10th International Conference on Verification, Model Checking and Abstract Interpretation (VMCAI 2009)
+3. [Automatic Inference of Frame Axioms Using Static Analysis](http://soarlab.org/2008/09/automatic-inference-of-frame-axioms-using-static-analysis/)  
+Zvonimir Rakamaric, Alan J. Hu  
+23rd IEEE/ACM International Conference on Automated Software Engineering (ASE 2008)
