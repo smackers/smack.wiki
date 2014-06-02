@@ -20,6 +20,7 @@ used in several verification research prototypes.
 * [[Home|Home]] (this page)
 * [[Smackers|Smackers]]
 * [[FAQ|FAQ]]
+* [[Publications|Publications]]
 
 
 ## Requirements
