@@ -253,3 +253,7 @@ as Corral.
   or you can join [SMACK's Google Group](http://groups.google.com/group/smack-dev)
   mailing list.  Even without a Google account, you may join by sending mail to
   [smack-dev+subscribe@googlegroups.com](mailto:smack-dev+subscribe@googlegroups.com).
+
+## Acknowledgements
+
+SMACK project is partially supported by NSF award CCF 1346756 and Microsoft Research SEIF award.
