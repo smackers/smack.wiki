@@ -32,8 +32,8 @@ SMACK depends on the following projects:
 * [mono](http://www.mono-project.com) (version 3.2.6) for Boogie and Corral back-end verifiers
 
 Currently, SMACK supports the following back-end verifiers:
-* [Boogie](http://boogie.codeplex.com) (changeset f59ad49fc3a4), default theorem prover is [Z3](http://z3.codeplex.com/)
-* [Corral](http://corral.codeplex.com) (changeset 9311d7273384), default theorem prover is [Z3](http://z3.codeplex.com/)
+* [Boogie](http://boogie.codeplex.com) (changeset 661c32e8d5ca), default theorem prover is [Z3](http://z3.codeplex.com/)
+* [Corral](http://corral.codeplex.com) (changeset df4d2e2ace82), default theorem prover is [Z3](http://z3.codeplex.com/)
 
 To configure, build, and install LLVM and Clang, follow their [Getting Started
 Quickly](http://llvm.org/docs/GettingStarted.html#getting-started-quickly-a-summary)
