@@ -139,11 +139,11 @@ Currently, SMACK comes with the following tools in the bin directory:
 * `llvm2bpl` is a bare-bone translator from LLVM bitcode into plain Boogie.
 * `smackgen` generates output Boogie files specifically formatted for a chosen
   back-end verifier.
-* `smack-verify` is a tool for statically verifying properties of programs written in
+* `smackverify` is a tool for statically verifying properties of programs written in
   C/C++. For a given input program, the tool checks for violations of
   user-provided assertions.
 
-Type `llvm2bpl.py -h`, `smackgen.py -h`, or `smack-verify.py -h` for a full
+Type `llvm2bpl.py -h`, `smackgen.py -h`, or `smackverify.py -h` for a full
 list of supported command line options.
 
 
@@ -173,7 +173,7 @@ directory.
 
 Simply run the SMACK verifier on your input C file:
 ```Shell
-smack-verify.py simple.c -o simple.bpl
+smackverify.py simple.c -o simple.bpl
 ```
 SMACK should report no errors for this example.
 
