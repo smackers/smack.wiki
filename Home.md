@@ -164,7 +164,7 @@ int main(void) {
 
   a = 1;
   a = incr(a);
-  __SMACK_assert(a == 2);
+  assert(a == 2);
   return 0;
 }
 ```
@@ -217,10 +217,10 @@ possible by interpreting the string passed as the first argument to
 which each occurrence of the `@` symbol is replaced by a subsequent argument.
 For instance, consider the following implementations of `smack.h`
 ````
-void __SMACK_assert(bool v) {
+void assert(bool v) {
   __SMACK_code("assert @ != 0;", v);
 }
-void __SMACK_assume(bool v) {
+void assume(bool v) {
   __SMACK_code("assume @ != 0;", v);
 }
 ````
