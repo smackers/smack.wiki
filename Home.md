@@ -107,7 +107,7 @@ which it always works.
 
 3. Build and install SMACK:
    ```Shell
-   makecd ..
+   make
    make install
    ```
    If everything goes well, you should now have `bin/smack` binary
