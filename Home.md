@@ -26,14 +26,15 @@ used in several verification research prototypes.
 ## Requirements
 
 SMACK depends on the following projects:
-* [LLVM](http://www.llvm.org) (release [3.4](http://llvm.org/releases/download.html#3.4)),
-  [Clang](http://clang.llvm.org) (release [3.4](http://llvm.org/releases/download.html#3.4))
+* [LLVM](http://www.llvm.org) (release [3.5.0](http://llvm.org/releases/download.html#3.5.0)),
+  [Clang](http://clang.llvm.org) (release [3.5.0](http://llvm.org/releases/download.html#3.5.0))
 * [Python](http://www.python.org) (version 2.7) for SMACK scripts
-* [mono](http://www.mono-project.com) (version 3.2.6) for Boogie and Corral back-end verifiers
+* [mono](http://www.mono-project.com) (version 3.8.0) for Boogie and Corral back-end verifiers
 
 Currently, SMACK supports the following back-end verifiers:
-* [Boogie](http://boogie.codeplex.com) (changeset 661c32e8d5ca), default theorem prover is [Z3](http://z3.codeplex.com/)
-* [Corral](http://corral.codeplex.com) (changeset df4d2e2ace82), default theorem prover is [Z3](http://z3.codeplex.com/)
+* [Boogie](http://boogie.codeplex.com) (changeset f801862ae9ca), default theorem prover is [Z3](http://z3.codeplex.com/)
+* [Corral](http://corral.codeplex.com) (changeset 05dc786b8a92), default theorem prover is [Z3](http://z3.codeplex.com/)
+* [Duality](http://corral.codeplex.com) (changeset 05dc786b8a92), default theorem prover is [Z3](http://z3.codeplex.com/)
 
 To configure, build, and install LLVM and Clang, follow their [Getting Started
 Quickly](http://llvm.org/docs/GettingStarted.html#getting-started-quickly-a-summary)
