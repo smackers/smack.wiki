@@ -127,11 +127,11 @@ as well as your `smack-install-dir/bin` directory!
 
 ### Running Regression Tests
 
-To make sure SMACK has been installed properly, run its regression tests.  Go
-to smack/test directory and compile the regression tests by running `make`. You
-should get a number of LLVM bitcode files, one per test.  Execute the
-regression test script with `./regtest.py` (or `./regtest-corral.py` if using
-Corral). All tests should pass.
+To make sure SMACK has been installed properly, run its regression tests. Go
+to smack/test directory and execute the regression test script with `./regtest.py`.
+Corral is used as the default verifier for running regressions, which can
+be easily changed using command line option `--verifier`, for example
+`./regtest.py --verifier boogie`. All tests should pass.
 
 
 ## SMACK Tools
