@@ -257,4 +257,4 @@ as Corral.
 
 ## Acknowledgements
 
-SMACK project is partially supported by NSF award CCF 1346756 and Microsoft Research SEIF award.
+SMACK project is partially supported by NSF award CCF 1346756 and Microsoft Research SEIF award. We also rely on University of Utah's [Emulab](http://www.emulab.net/) infrastructure for extensive benchmarking of SMACK.
