@@ -37,7 +37,7 @@ Currently, SMACK supports the following back-end verifiers:
 * [Corral](http://corral.codeplex.com), default theorem prover is [Z3](http://z3.codeplex.com/)
 * [Duality](http://corral.codeplex.com), default theorem prover is [Z3](http://z3.codeplex.com/)
 
-see [here](bin/versions) for compatible version numbers of the aforementioned projects.
+see [here](bin/build.sh) for compatible version numbers of the aforementioned projects.
 
 To configure, build, and install LLVM and Clang, follow their [Getting Started
 Quickly](http://llvm.org/docs/GettingStarted.html#getting-started-quickly-a-summary)
