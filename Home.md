@@ -3,27 +3,27 @@
 SMACK is a *bounded software verifier*, verifying the assertions in its
 input programs up to a given bound on loop iterations and recursion depth.
 SMACK can verify C programs, such as the following:
+````c
+// examples/simple/simple.c
+#include "smack.h"
 
-    // examples/simple/simple.c
-    #include "smack.h"
+int incr(int x) {
+  return x + 1;
+}
 
-    int incr(int x) {
-      return x + 1;
-    }
+int main(void) {
+  int a, b;
 
-    int main(void) {
-      int a, b;
-
-      a = b = __VERIFIER_nondet_int();
-      a = incr(a);
-      assert(a == b + 1);
-      return 0;
-    }
-
+  a = b = __VERIFIER_nondet_int();
+  a = incr(a);
+  assert(a == b + 1);
+  return 0;
+}
+````
 The command
-
-    smackverify.py simple.c
-
+````Shell
+smackverify.py simple.c
+````
 reports that the assertion `a == b + 1` cannot be violated. Besides the
 features of this very simple example, SMACK handles every complicated feature
 of the C language, including dynamic memory allocation, pointer arithmetic, and
