@@ -22,13 +22,13 @@ vagrant up
 ````
 This can take a few minutes the first time around, since it includes the
 download of a virtual machine image and the installation of several other
-packages. When this step finished, our virtual machine should be up and
+packages. When this step finishes, our virtual machine should be up and
 running; verify this with the `vagrant status` command. Then open a shell to
 the running virtual machine via SSH:
 ````Shell
 vagrant ssh
 ````
-and follow the usage instructions below. When finished, simply close the SSH
+and proceed to using SMACK. When finished, simply close the SSH
 session, and halt, suspect, or destroy the virtual machine:
 ````Shell
 vagrant destroy
