@@ -111,6 +111,7 @@ prefix, add the additional flag:
 ````Shell
 -DCMAKE_INSTALL_PREFIX=PREFIX
 ````
+substituting the string `PREFIX` for the desired location.
 
 Actually running SMACK relies on the environment variables `BOOGIE` and
 `CORRAL` targeting the `Boogie.exe` and `corral.exe` executables, for instance
