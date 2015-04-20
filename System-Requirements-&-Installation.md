@@ -107,7 +107,10 @@ make install
 ````
 Note that the `llvm-config` binary must be in your executable `PATH`.
 To specify an install location `PREFIX` other than the default installation
-prefix, add the additional flag `-DCMAKE_INSTALL_PREFIX=PREFIX`.
+prefix, add the additional flag:
+````Shell
+-DCMAKE_INSTALL_PREFIX=PREFIX
+````
 
 Actually running SMACK relies on the environment variables `BOOGIE` and
 `CORRAL` targeting the `Boogie.exe` and `corral.exe` executables, for instance
@@ -122,7 +125,7 @@ Boogie/Corral correctly by running, for example:
 BOOGIE
 ````
 Finally, note that the following LLVM and Clang binaries must be in your
-executable `PATH`: `clang`, `llvm-config`, `llvm-link`.
+executable path: `clang`, `llvm-config`, `llvm-link`.
 
 ### Verifying the SMACK Installation
 
