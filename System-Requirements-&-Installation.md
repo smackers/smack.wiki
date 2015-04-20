@@ -121,10 +121,16 @@ export BOOGIE="mono /XXX/Boogie/Binaries/Boogie.exe"
 export CORRAL="mono /YYY/Corral/bin/Release/corral.exe"
 ````
 Source the preceding lines in your shell’s `.profile`, and ensure they invoke
-Boogie/Corral correctly by running, for example:
+Boogie/Corral correctly. For example, running
 ````Shell
 BOOGIE
 ````
+should result in
+````
+*** Error: No input files were specified.
+````
+printed to standard output.
+
 Finally, note that the following LLVM and Clang binaries must be in your
 executable path: `clang`, `llvm-config`, `llvm-link`.
 
