@@ -72,7 +72,7 @@ reference guidelines for manual installation.
 ### Installation on OS X
 
 The general instructions for installation on OS X mainly follow those above for
-Linux, and are outline in our automated [build.sh][] script in `bin/build.sh`.
+Linux, and are outlined in our automated [build.sh][] script in `bin/build.sh`.
 Note however that `bin/build.sh` does not run on OS X — it can only be used as
 reference guidelines.
 
