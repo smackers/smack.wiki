@@ -1,4 +1,4 @@
-1. [SMACK+Corral: A Modular Verifier]()  
+1. [SMACK+Corral: A Modular Verifier (Competition Contribution)](http://soarlab.org/2015/01/smackcorral-a-modular-verifier-competition-contribution/)  
 Arvind Haran, Montgomery Carter, Michael Emmi, Akash Lal, Shaz Qadeer, and Zvonimir Rakamaric  
 21st International Conference on Tools and Algorithms for the Construction and Analysis of Systems (TACAS 2015)
 
