@@ -1,3 +1,3 @@
 # Demonstrations
 
-A narrated demonstration of SMACK can be seen at https://www.youtube.com/watch?v=boEAKeXDl
+A narrated introduction and demonstration of SMACK can be seen at https://youtu.be/BqkAH0HNjTU
