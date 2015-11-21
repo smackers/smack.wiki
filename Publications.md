@@ -6,6 +6,10 @@ Pantazis Deligiannis, Alastair F. Donaldson, Zvonimir Rakamaric,
 Arvind Haran, Montgomery Carter, Michael Emmi, Akash Lal, Shaz Qadeer, Zvonimir Rakamaric,
 21st International Conference on Tools and Algorithms for the Construction and Analysis of Systems (TACAS 2015)
 
+1. [ICE: A Robust Framework for Learning Invariants](http://madhu.cs.illinois.edu/CAV14ice.pdf),
+Pranav Garg, Christof Löding, P. Madhusudan, Daniel Neider,
+26th International Conference on Computer Aided Verification (CAV 2014)
+
 1. [SMACK: Decoupling Source Language Details from Verifier Implementations](http://soarlab.org/2014/05/smack-decoupling-source-language-details-from-verifier-implementations/) **[main reference]**,
 Zvonimir Rakamaric, Michael Emmi,
 26th International Conference on Computer Aided Verification (CAV 2014)
