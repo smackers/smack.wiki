@@ -1,3 +1,7 @@
+1. [SMACK Software Verification Toolchain](http://soarlab.org/2016/02/icse2016-chwre/),
+Montgomery Carter, Shaobo He, Jonathan Whitaker, Zvonimir Rakamaric, Michael Emmi,
+Demonstrations Track at the 38th IEEE/ACM International Conference on Software Engineering (ICSE 2016)
+
 1. [Fast and Precise Symbolic Analysis of Concurrency Bugs in Device Drivers](http://soarlab.org/2015/08/ase2015-ddr/),
 Pantazis Deligiannis, Alastair F. Donaldson, Zvonimir Rakamaric,
 30th IEEE/ACM International Conference on Automated Software Engineering (ASE 2015)
