@@ -1,13 +1,8 @@
-Currently, SMACK comes with the following tools in the bin directory:
-* `llvm2bpl` is a bare-bone translator from LLVM bitcode into plain Boogie.
-* `smackgen` generates output Boogie files specifically formatted for a chosen
-  back-end verifier.
-* `smackverify` is a tool for statically verifying properties of programs written in
-  C/C++. For a given input program, the tool checks for violations of
-  user-provided assertions.
-
-Type `llvm2bpl.py -h`, `smackgen.py -h`, or `smackverify.py -h` for a full
-list of supported command line options.
+SMACK software verifier is run using the `smack` tool in the bin directory.
+For a given input C/C++ program, the tool checks for violations of user-provided
+assertions. SMACK has a number of command line options that can be used
+to fine-tune the toolchain. Type `smack -h` for a full list of supported command
+line options.
 
 
 ### Using The SMACK Verifier
@@ -15,7 +10,7 @@ list of supported command line options.
 Next, we illustrate how to verify the following simple C program using the SMACK
 verifier:
 ```C
-// simple.c
+// examples/simple/simple.c
 #include "smack.h"
 
 int incr(int x) {
@@ -23,20 +18,22 @@ int incr(int x) {
 }
 
 int main(void) {
-  int a;
+  int a, b;
 
-  a = 1;
+  a = b = __VERIFIER_nondet_int();
   a = incr(a);
-  assert(a == 2);
+  assert(a == b + 1);
   return 0;
 }
 ```
 Note that this example can also be found in the smack/examples/simple
-directory.
+directory. SMACK defines a number of functions (one for each basic type)
+for introducing nondeterministic (i.e., unconstrained) values, such as
+`__VERIFIER_nondet_int` used in this example.
 
 Simply run the SMACK verifier on your input C file:
 ```Shell
-smackverify.py simple.c -o simple.bpl
+smack simple.c
 ```
 SMACK should report no errors for this example.
 
