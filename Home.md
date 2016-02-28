@@ -1,8 +1,11 @@
 [![SOAR Lab](https://raw.github.com/wiki/smackers/smack/soarlab.png)](http://soarlab.org/) [![IMDEA Software Institute](http://www.software.imdea.org/img/logo.png)](http://software.imdea.org/)
 
-SMACK is a *bounded software verifier*, verifying the assertions in its
-input programs up to a given bound on loop iterations and recursion depth.
-SMACK can verify C programs, such as the following:
+SMACK is both a *modular software verification toolchain* and a
+*self-contained software verifier*. It can be used to verify the assertions
+in its input programs. In its default mode, assertions are verified up to a
+given bound on loop iterations and recursion depth; it contains experimental
+support for unbounded verification as well. For example, SMACK can verify C
+programs as the following:
 ````c
 // examples/simple/simple.c
 #include "smack.h"
@@ -22,7 +25,7 @@ int main(void) {
 ````
 The command
 ````Shell
-smackverify.py simple.c
+smack simple.c
 ````
 reports that the assertion `a == b + 1` cannot be violated. Besides the
 features of this very simple example, SMACK handles every complicated feature
