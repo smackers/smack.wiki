@@ -29,7 +29,7 @@ the running virtual machine via SSH:
 vagrant ssh
 ````
 and proceed to using SMACK. When finished, simply close the SSH
-session, and halt, suspect, or destroy the virtual machine:
+session, and halt, suspend, or destroy the virtual machine:
 ````Shell
 vagrant destroy
 ````
